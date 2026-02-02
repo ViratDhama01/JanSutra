@@ -1,0 +1,7 @@
+playwright
+opencv-python
+pytesseract
+numpy
+pillow
+customtkinter
+packaging

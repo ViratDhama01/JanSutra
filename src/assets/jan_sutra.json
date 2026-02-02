@@ -1,0 +1,32 @@
+{
+    "personal_details": {
+        "full_name": "virat",
+        "father_name": "Rajeev Dhama",
+        "dob": "2006-10-05",
+        "gender": "Male",
+        "aadhaar": "919526924685",
+        "mobile": "9027906262",
+        "email": "virat.dhama01@gmail.com",
+        "mobile_number": "9027906262",
+        "applicant_name": "Virat Dhama"
+    },
+    "address_details": {
+        "address_line1": "bianuli",
+        "address_line2": "Binauli",
+        "village": "Binauli",
+        "district": "Baghpat",
+        "state": "Uttar Pardesh",
+        "pincode": "250345"
+    },
+    "banking_details": {
+        "account_holder": "Virat Dhama",
+        "account_number": "112233445566",
+        "bank_name": "State Bank of India",
+        "ifsc_code": "SBIN0001234",
+        "branch_name": "binauli"
+    },
+    "scheme_details": {
+        "consumer_id": "123456789",
+        "farmer_id": "FRM-2024-001"
+    }
+}
